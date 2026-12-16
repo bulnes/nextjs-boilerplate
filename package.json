@@ -59,7 +59,7 @@
     "@playwright/test": "1.65.0",
     "@storybook/addon-a11y": "10.6.7",
     "@storybook/addon-docs": "10.6.7",
-    "@storybook/nextjs-vite": "10.6.7",
+    "@storybook/nextjs-vite": "11.0.5",
     "@tailwindcss/postcss": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "7.0.1",
